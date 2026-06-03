@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      try {
+        let numerator = 10;
+        let denominator = 0;
+
+        if (denominator === 0) {
+          throw new Error("Division by zero is not allowed.");
+        }
+
+        let result = numerator / denominator;
+
+        console.log(result);
+      } catch (error) {
+        console.log("Error:", error.message);
+      } finally {
+        console.log("Program execution completed.");
+      }
+    </script>
+  </body>
+</html>
